@@ -1,6 +1,6 @@
 <!-- Waving Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:172554,100:2563eb&height=210&section=header&text=Chanul%20Dilhara&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Automation%20%26%20AI&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:172554,100:2563eb&height=210&section=header&text=Chanul%20Dilhara&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Automation%20%26amp%3B%20AI&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
 </p>
 
 <!-- Terminal Typing Prompt -->
