@@ -109,34 +109,8 @@
 
 ### `>_` tech_toolkit
 
-<p align="center">
-  <b>Languages</b><br/>
-  <img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3b82f6"/>
-  <img src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=3b82f6"/>
-  <img src="https://img.shields.io/badge/C++-0f172a?style=for-the-badge&logo=cplusplus&logoColor=3b82f6"/>
-  <img src="https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=3b82f6"/>
-  <img src="https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3b82f6"/>
-  <img src="https://img.shields.io/badge/Visual_Basic-0f172a?style=for-the-badge&logo=dotnet&logoColor=3b82f6"/>
-  <img src="https://img.shields.io/badge/Pascal-0f172a?style=for-the-badge&logo=delphi&logoColor=3b82f6"/>
-</p>
-
-<p align="center">
-  <b>Web &amp; Frameworks</b><br/>
-  <img src="https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=60a5fa"/>
-  <img src="https://img.shields.io/badge/Angular-0f172a?style=for-the-badge&logo=angular&logoColor=60a5fa"/>
-  <img src="https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=60a5fa"/>
-  <img src="https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=60a5fa"/>
-</p>
-
-<p align="center">
-  <b>Tools · Platforms · Creative</b><br/>
-  <img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=3b82f6"/>
-  <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=3b82f6"/>
-  <img src="https://img.shields.io/badge/MySQL-0f172a?style=for-the-badge&logo=mysql&logoColor=3b82f6"/>
-  <img src="https://img.shields.io/badge/Arduino-0f172a?style=for-the-badge&logo=arduino&logoColor=3b82f6"/>
-  <img src="https://img.shields.io/badge/Photoshop-0f172a?style=for-the-badge&logo=adobephotoshop&logoColor=60a5fa"/>
-  <img src="https://img.shields.io/badge/Illustrator-0f172a?style=for-the-badge&logo=adobeillustrator&logoColor=60a5fa"/>
-  <img src="https://img.shields.io/badge/Premiere_Pro-0f172a?style=for-the-badge&logo=adobepremierepro&logoColor=60a5fa"/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,ts,react,angular,html,css,mysql,git,github,vscode,arduino,ps,ai,pr&theme=dark&perline=17" alt="Tech Toolkit"/>
 </p>
 
 ---
