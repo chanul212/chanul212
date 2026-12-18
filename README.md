@@ -10,11 +10,11 @@
 
 <!-- Social & Quick Links -->
 <p align="center">
-  <a href="https://chanul212.github.io/Chanul-Dilhara-Web-Site/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
-  <a href="https://cynocor.com"><img src="https://img.shields.io/badge/CYNOCOR-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
-  <a href="https://cards.cynocor.com/chanul/"><img src="https://img.shields.io/badge/Digital_Card-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
-  <a href="https://www.linkedin.com/in/chanul-dilhara-0a35a6379/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
-  <a href="mailto:rmcdilhara123@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
+  <a href="https://chanul212.github.io/Chanul-Dilhara-Web-Site/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
+  <a href="https://cynocor.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/CYNOCOR-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
+  <a href="https://cards.cynocor.com/chanul/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Digital_Card-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
+  <a href="https://www.linkedin.com/in/chanul-dilhara-0a35a6379/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
+  <a href="mailto:rmcdilhara123@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
 </p>
 
 ---
@@ -75,7 +75,7 @@
     <td colspan="3" valign="top">
       <h4>CYNOCOR &amp; CYNO BOT &nbsp;<code>FOUNDER · ACTIVE</code></h4>
       <p>
-        Founded and lead a six-member team at <a href="https://cynocor.com">cynocor.com</a> building <b>IoT, AI automation, and full-stack solutions</b> for clients - including <b>CYNO BOT</b>, a standing human-sized university &amp; industry assistant robot built for our Agile Team Project.
+        Founded and lead a six-member team at <a href="https://cynocor.com" target="_blank" rel="noopener noreferrer">cynocor.com</a> building <b>IoT, AI automation, and full-stack solutions</b> for clients - including <b>CYNO BOT</b>, a standing human-sized university &amp; industry assistant robot built for our Agile Team Project.
       </p>
       <p>
         <img src="https://img.shields.io/badge/IoT_%26_Robotics-0f172a?style=flat-square&logo=arduino&logoColor=3b82f6"/>
@@ -88,17 +88,17 @@
   <!-- Bento Bottom Row: 3-Column Project Cards -->
   <tr>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/chanul212/Data-Analysis-Tool-for-Flight-Departure">Flight Departure Analyzer</a></h4>
+      <h4><a href="https://github.com/chanul212/Data-Analysis-Tool-for-Flight-Departure" target="_blank" rel="noopener noreferrer">Flight Departure Analyzer</a></h4>
       <sub><code>PYTHON · DATA</code></sub>
       <p>Processes CSV flight datasets with a custom graphics module to visualize hourly departures, track delays, and export automated summary reports.</p>
     </td>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/chanul212/IPv4-CAL-Web-Application">IPv4 Subnet Calculator</a></h4>
+      <h4><a href="https://github.com/chanul212/IPv4-CAL-Web-Application" target="_blank" rel="noopener noreferrer">IPv4 Subnet Calculator</a></h4>
       <sub><code>WEB + VISUAL BASIC GUI</code></sub>
       <p>Computes IPv4 network &amp; broadcast addresses, binary masks, and usable IP ranges - built both as a web app (HTML/CSS/JS) and a Visual Basic desktop GUI.</p>
     </td>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/chanul212/lifebelowwater_wdd_cw">Life Below Water (SDG-14)</a></h4>
+      <h4><a href="https://github.com/chanul212/lifebelowwater_wdd_cw" target="_blank" rel="noopener noreferrer">Life Below Water (SDG-14)</a></h4>
       <sub><code>HTML5 · CSS3 · JS</code></sub>
       <p>Team-built responsive web application for the University of Westminster promoting ocean conservation under UN Sustainable Development Goal 14.</p>
     </td>
@@ -160,11 +160,11 @@
 
 <p align="center">
   <b>Let's build something that matters.</b><br/>
-  <a href="https://www.linkedin.com/in/chanul-dilhara-0a35a6379/">LinkedIn</a> &nbsp;•&nbsp;
-  <a href="https://cynocor.com">CYNOCOR</a> &nbsp;•&nbsp;
-  <a href="https://cards.cynocor.com/chanul/">Digital Card</a> &nbsp;•&nbsp;
-  <a href="https://chanul212.github.io/Chanul-Dilhara-Web-Site/">Portfolio</a> &nbsp;•&nbsp;
-  <a href="mailto:rmcdilhara123@gmail.com">rmcdilhara123@gmail.com</a>
+  <a href="https://www.linkedin.com/in/chanul-dilhara-0a35a6379/" target="_blank" rel="noopener noreferrer">LinkedIn</a> &nbsp;•&nbsp;
+  <a href="https://cynocor.com" target="_blank" rel="noopener noreferrer">CYNOCOR</a> &nbsp;•&nbsp;
+  <a href="https://cards.cynocor.com/chanul/" target="_blank" rel="noopener noreferrer">Digital Card</a> &nbsp;•&nbsp;
+  <a href="https://chanul212.github.io/Chanul-Dilhara-Web-Site/" target="_blank" rel="noopener noreferrer">Portfolio</a> &nbsp;•&nbsp;
+  <a href="mailto:rmcdilhara123@gmail.com" target="_blank" rel="noopener noreferrer">rmcdilhara123@gmail.com</a>
 </p>
 
 <!-- Waving Footer -->
