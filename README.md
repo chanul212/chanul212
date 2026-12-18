@@ -10,11 +10,11 @@
 
 <!-- Social & Quick Links -->
 <p align="center">
-  <a href="https://chanul212.github.io/Chanul-Dilhara-Web-Site/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=flat-square&logo=googlechrome&logoColor=60a5fa"/></a>
-  <a href="https://cynocor.com"><img src="https://img.shields.io/badge/CYNOCOR-0f172a?style=flat-square&logo=vercel&logoColor=60a5fa"/></a>
-  <a href="https://cards.cynocor.com/chanul/"><img src="https://img.shields.io/badge/Digital_Card-0f172a?style=flat-square&logo=linktree&logoColor=60a5fa"/></a>
-  <a href="https://www.linkedin.com/in/chanul-dilhara-0a35a6379/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=60a5fa"/></a>
-  <a href="mailto:rmcdilhara123@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=60a5fa"/></a>
+  <a href="https://chanul212.github.io/Chanul-Dilhara-Web-Site/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
+  <a href="https://cynocor.com"><img src="https://img.shields.io/badge/CYNOCOR-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
+  <a href="https://cards.cynocor.com/chanul/"><img src="https://img.shields.io/badge/Digital_Card-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
+  <a href="https://www.linkedin.com/in/chanul-dilhara-0a35a6379/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
+  <a href="mailto:rmcdilhara123@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMiAxMiI%2BPGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjQiIGZpbGw9IiM2MGE1ZmEiLz48L3N2Zz4%3D"/></a>
 </p>
 
 ---
