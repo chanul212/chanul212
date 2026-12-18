@@ -5,7 +5,7 @@
 
 <!-- Terminal Typing Prompt -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=4200&pause=1600&color=60A5FA&center=true&vCenter=true&width=680&lines=%3E_+whoami+-+Founder+%40+CYNOCOR;%3E_+edu+-+BSc+(Hons)+CS+%40+IIT+%7C+Univ.+of+Westminster;%3E_+building+-+IoT%2C+AI+automation+%26+full-stack+solutions;%3E_+member+-+IEEE+Student+Branch+(IIT)+%26+IEEE+Computer+Society" alt="Terminal intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=4200&pause=1600&color=60A5FA&center=true&vCenter=true&width=680&lines=%3E_+whoami+-+Founder+%40+CYNOCOR;%3E_+edu+-+BSc+(Hons)+CS+%40+IIT+%7C+University+of+Westminster;%3E_+building+-+IoT%2C+AI+automation+%26+full-stack+solutions;%3E_+member+-+IEEE+Student+Branch+(IIT)+%26+IEEE+Computer+Society" alt="Terminal intro"/>
 </p>
 
 <!-- Social & Quick Links -->
