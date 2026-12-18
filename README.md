@@ -5,7 +5,7 @@
 
 <!-- Terminal Typing Prompt -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=900&color=60A5FA&center=true&vCenter=true&width=680&lines=%3E_+whoami+%E2%80%94+Co-Founder+%40+CYNOCOR+%7C+Hayleys+Fentons;%3E_+role+%E2%80%94+Product+Direction+%26+Technical+Architecture;%3E_+edu+%E2%80%94+BSc+(Hons)+Computer+Science+%40+Univ.+of+Westminster;%3E_+mission+%E2%80%94+Clean+code%2C+intelligent+systems+%26+great+UX" alt="Terminal intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=900&color=60A5FA&center=true&vCenter=true&width=680&lines=%3E_+whoami+-+Co-Founder+%40+CYNOCOR+%7C+Hayleys+Fentons;%3E_+role+-+Product+Direction+%26+Technical+Architecture;%3E_+edu+-+BSc+(Hons)+Computer+Science+%40+Univ.+of+Westminster;%3E_+mission+-+Clean+code%2C+intelligent+systems+%26+great+UX" alt="Terminal intro"/>
 </p>
 
 <!-- Social & Quick Links -->
@@ -25,16 +25,16 @@
   <tr>
     <td width="55%" valign="top">
       <p>
-        Hi, I'm <b>Chanul Dilhara</b> — a second-year <b>Computer Science</b> undergraduate at the <b>University of Westminster</b>, based in Sri Lanka.
+        Hi, I'm <b>Chanul Dilhara</b> - a second-year <b>Computer Science</b> undergraduate at the <b>University of Westminster</b>, based in Sri Lanka.
       </p>
       <p>
-        I combine <b>Software Engineering</b> and <b>Machine Learning</b> with hands-on roots as a <b>hardware technician</b> and a background in <b>graphic design &amp; visual storytelling</b> — because the smartest backend still needs a sharp, human-first experience.
+        I combine <b>Software Engineering</b> and <b>Machine Learning</b> with hands-on roots as a <b>hardware technician</b> and a background in <b>graphic design &amp; visual storytelling</b> - because the smartest backend still needs a sharp, human-first experience.
       </p>
       <ul>
-        <li><b>Co-Founder @ CYNOCOR</b> — Product Direction &amp; Technical Architecture</li>
-        <li><b>Hayleys Fentons</b> — Industry experience &amp; engineering mindset</li>
-        <li><b>Focus Areas</b> — Software Engineering, ML, Data Science &amp; Full-Stack Web</li>
-        <li><b>Open to</b> — Internships, engineering collaborations &amp; building ambitious products</li>
+        <li><b>Co-Founder @ CYNOCOR</b> - Product Direction &amp; Technical Architecture</li>
+        <li><b>Hayleys Fentons</b> - Industry experience &amp; engineering mindset</li>
+        <li><b>Focus Areas</b> - Software Engineering, ML, Data Science &amp; Full-Stack Web</li>
+        <li><b>Open to</b> - Internships, engineering collaborations &amp; building ambitious products</li>
       </ul>
     </td>
     <td width="45%" valign="top">
@@ -76,7 +76,7 @@
     <td colspan="3" valign="top">
       <h4>CYNOCOR &nbsp;<code>CO-FOUNDER · ACTIVE</code></h4>
       <p>
-        Leading <b>Product Direction &amp; Technical Architecture</b> at <a href="https://cynocor.com">cynocor.com</a> — designing end-to-end systems that bridge AI, robotics, and modern web platforms from concept to shipped product.
+        Leading <b>Product Direction &amp; Technical Architecture</b> at <a href="https://cynocor.com">cynocor.com</a> - designing end-to-end systems that bridge AI, robotics, and modern web platforms from concept to shipped product.
       </p>
       <p>
         <img src="https://img.shields.io/badge/Product_Direction-0f172a?style=flat-square&logo=vercel&logoColor=3b82f6"/>
@@ -96,7 +96,7 @@
     <td width="33%" valign="top">
       <h4><a href="https://github.com/chanul212/IPv4-CAL-Web-Application">IPv4 Network Suite</a></h4>
       <sub><code>WEB + DESKTOP</code></sub>
-      <p>Fast IPv4 subnetting available as both a web app and a Windows GUI tool — instant Network Address, Broadcast, CIDR binary masks &amp; usable IP ranges.</p>
+      <p>Fast IPv4 subnetting available as both a web app and a Windows GUI tool - instant Network Address, Broadcast, CIDR binary masks &amp; usable IP ranges.</p>
     </td>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/chanul212/products-api">Products API</a></h4>
